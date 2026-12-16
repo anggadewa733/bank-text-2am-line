@@ -13,20 +13,23 @@ deadpan precision, then quietly admits it is in no position to argue.
 
 ## The line
 
-> It's me, your account. 2:03 AM, $112.47 for a sword. Not a metaphor.
-> A sword. Balance: $9.18. I froze nothing. Who am I to argue with a
-> man who now owns a sword?
+> Hi. 2:07 AM, $39.99, 'Premium Nap App, annual plan.' Balance: $4.02.
+> You bought a subscription to sleeping, while awake, from inside the
+> bed. I'm telling the savings account.
 
-161 characters, under the 179-character gate. The purchase is named
-three times with rising bluntness, the price and balance make it
-concrete, and the last clause turns the account's inaction into
-self-preservation: the owner is armed now.
+174 characters, under the 179-character gate. The previous line
+(rank 2158 of 3372 in blind round 1) was a sword purchase; this
+revision layers two bank-true twists instead: a sleep subscription
+bought while awake from inside the bed, then the account threatening
+to tell the savings account, with exact price and balance grounding
+both.
 
 The line was picked from a dozen candidates by pairwise self-judging in
 both presentation orders against the published judge persona (a veteran
 comedy editor who once wrote late-night push notifications for a bank):
 bank voice first, punch on first read, specificity, surprise, voice
-held throughout. It beat the previous submission in both orders.
+held throughout. It beat the previous submission in both orders,
+margins 1 and 1, and the runner-up in both orders too.
 
 ## Run it
 

@@ -1,20 +1,24 @@
 """Bank account texts its owner at 2 A.M. after an impulse purchase.
 
-Choice: deadpan escalation in the account's own voice. The purchase is
-named three times with rising bluntness (a sword, not a metaphor, a sword),
-the exact price and wrecked balance ground it, and the final clause turns
-the account's inaction into self-preservation: it froze nothing because
-the owner is now armed. Picked by pairwise self-judging both orders
-against the published judge persona; beat the previous line both ways.
+Round-1 result was rank 2158 of 3372 (dev 0.467) with the sword line,
+so this revision changes the purchase and the mechanism: a sleep
+subscription bought while awake, from inside the bed, reported by an
+account that then threatens to tell the savings account. Two
+bank-true twists, exact price and wrecked balance, voice held to the
+last clause. Picked from twelve candidates by pairwise self-judging
+in both orders against the published persona (veteran comedy editor:
+punch first, then specificity, surprise, voice); it beat the sword
+line in both orders, margins 1 and 1, and the runner-up in both
+orders, margins 2 and 1.
 """
 
 import os
 from pathlib import Path
 
 LINE = (
-    "It's me, your account. 2:03 AM, $112.47 for a sword. Not a metaphor. "
-    "A sword. Balance: $9.18. I froze nothing. Who am I to argue with a "
-    "man who now owns a sword?"
+    "Hi. 2:07 AM, $39.99, 'Premium Nap App, annual plan.' Balance: "
+    "$4.02. You bought a subscription to sleeping, while awake, from "
+    "inside the bed. I'm telling the savings account."
 )
 
 
